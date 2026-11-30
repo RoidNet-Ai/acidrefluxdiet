@@ -1,0 +1,91 @@
+/// EN/AR string table. `S.lang` is 'en' or 'ar'; widgets call S.t(key).
+class S {
+  S._();
+
+  static String lang = 'en';
+
+  static Iterable<String> get keys => _v.keys;
+
+  static bool has(String key, String l) => _v[key]?.containsKey(l) ?? false;
+
+  static String _pick(Map<String, String> m) => m[lang] ?? m['en'] ?? '';
+
+  static String t(String key) => _pick(_v[key] ?? const {'en': ''});
+
+  static const Map<String, Map<String, String>> _v = {
+    'tabMore': {'en': 'More', 'ar': 'المزيد'},
+    'all': {'en': 'All', 'ar': 'الكل'},
+    'cancel': {'en': 'Cancel', 'ar': 'إلغاء'},
+    'save': {'en': 'Save', 'ar': 'حفظ'},
+    'logDelete': {'en': 'Delete', 'ar': 'حذف'},
+    'logClear': {'en': 'Clear list', 'ar': 'مسح القائمة'},
+    'srcLabel': {'en': 'Source', 'ar': 'المصدر'},
+    'proSupport': {'en': 'Supports ongoing development', 'ar': 'يدعم التطوير المستمر'},
+    'paywallRestore': {'en': 'Restore', 'ar': 'استعادة المشتريات'},
+    'language': {'en': 'Language', 'ar': 'اللغة'},
+    'about': {'en': 'About', 'ar': 'حول'},
+    'getPro': {'en': 'Go Pro', 'ar': 'النسخة الاحترافية'},
+    'proUnavailable': {'en': 'Purchases are not configured in this build.', 'ar': 'المشتريات غير مفعلة في هذه النسخة.'},
+    'sources': {'en': 'Sources', 'ar': 'المصادر'},
+    'appTitle': {'en': 'Acid Reflux Diet Tracker', 'ar': 'متتبع حمية الارتجاع الحمضي'},
+    'tabFoods': {'en': 'Foods', 'ar': 'الأطعمة'},
+    'tabLog': {'en': 'Log', 'ar': 'السجل'},
+    'tabPatterns': {'en': 'Patterns', 'ar': 'الأنماط'},
+    'tabTiming': {'en': 'Timing', 'ar': 'التوقيت'},
+    'foodsTitle': {'en': 'Foods and drinks', 'ar': 'الأطعمة والمشروبات'},
+    'foodsIntro': {'en': 'NIDDK names seven groups of foods and drinks commonly linked to GERD symptoms. The examples in each group are ours. Triggers differ from person to person, and neither NIDDK nor this app lists foods that are safe.', 'ar': 'يذكر NIDDK سبع مجموعات من الأطعمة والمشروبات المرتبطة عادة بأعراض GERD. الأمثلة في كل مجموعة من عندنا. تختلف المحفزات من شخص لآخر، ولا يذكر NIDDK ولا هذا التطبيق أطعمة آمنة.'},
+    'cat_acidic': {'en': 'Acidic foods', 'ar': 'أطعمة حمضية'},
+    'cat_alcohol': {'en': 'Alcoholic drinks', 'ar': 'مشروبات كحولية'},
+    'cat_chocolate': {'en': 'Chocolate', 'ar': 'شوكولاتة'},
+    'cat_caffeine': {'en': 'Coffee and caffeine', 'ar': 'قهوة وكافيين'},
+    'cat_highfat': {'en': 'High-fat foods', 'ar': 'أطعمة عالية الدهون'},
+    'cat_mint': {'en': 'Mint', 'ar': 'نعناع'},
+    'cat_spicy': {'en': 'Spicy foods', 'ar': 'أطعمة حارة'},
+    'foodNote': {'en': 'Commonly linked, individual triggers vary. Not a list of foods to avoid.', 'ar': 'مرتبط عادة بالأعراض، والمحفزات تختلف من شخص لآخر. ليست قائمة بما يجب تجنبه.'},
+    'logTitle': {'en': 'Food and symptom log', 'ar': 'سجل الطعام والأعراض'},
+    'logEmpty': {'en': 'Nothing logged yet. Add what you ate or drank and how you felt afterwards.', 'ar': 'لا شيء مسجل بعد. أضف ما أكلته أو شربته وكيف شعرت بعده.'},
+    'logAdd': {'en': 'Add entry', 'ar': 'إضافة'},
+    'logWhat': {'en': 'What did you eat or drink?', 'ar': 'ماذا أكلت أو شربت؟'},
+    'logFree': {'en': 'Other food or drink (optional)', 'ar': 'طعام أو مشروب آخر (اختياري)'},
+    'logSymptom': {'en': 'Symptoms afterwards', 'ar': 'الأعراض بعد ذلك'},
+    'sev0': {'en': 'None', 'ar': 'لا شيء'},
+    'sev1': {'en': 'Mild', 'ar': 'خفيفة'},
+    'sev2': {'en': 'Moderate', 'ar': 'متوسطة'},
+    'sev3': {'en': 'Severe', 'ar': 'شديدة'},
+    'errLog': {'en': 'Pick at least one food or drink, or type one.', 'ar': 'اختر طعاماً أو مشروباً واحداً على الأقل، أو اكتبه.'},
+    'logNote': {'en': 'Stored on this device only.', 'ar': 'محفوظ على هذا الجهاز فقط.'},
+    'patTitle': {'en': 'Patterns in your log', 'ar': 'الأنماط في سجلك'},
+    'patIntro': {'en': 'Counts from your own entries only. A higher rate is not proof that a food causes symptoms.', 'ar': 'أعداد من إدخالاتك فقط. ارتفاع النسبة لا يثبت أن الطعام سبب الأعراض.'},
+    'patEmpty': {'en': 'Not enough entries yet. An item needs at least 3 entries to show here.', 'ar': 'لا توجد إدخالات كافية. يحتاج العنصر إلى 3 إدخالات على الأقل ليظهر هنا.'},
+    'patGroups': {'en': 'By group', 'ar': 'حسب المجموعة'},
+    'patFoods': {'en': 'By food or drink', 'ar': 'حسب الطعام أو المشروب'},
+    'patRate': {'en': 'with symptoms', 'ar': 'مع أعراض'},
+    'patOf': {'en': 'of', 'ar': 'من'},
+    'patTotal': {'en': 'Entries in your log', 'ar': 'الإدخالات في سجلك'},
+    'timeTitle': {'en': 'Meal timing', 'ar': 'توقيت الوجبات'},
+    'timeIntro': {'en': 'NIDDK: if you have symptoms at night or when lying down, eating meals at least 3 hours before you lie down or go to bed may improve symptoms.', 'ar': 'يذكر NIDDK: إذا كانت لديك أعراض ليلاً أو عند الاستلقاء، فقد يحسّنها تناول الوجبات قبل الاستلقاء أو النوم بثلاث ساعات على الأقل.'},
+    'timeLast': {'en': 'I finish my last meal at', 'ar': 'أنهي آخر وجبة في'},
+    'timeEarliest': {'en': 'Earliest time to lie down', 'ar': 'أبكر وقت للاستلقاء'},
+    'timeBed': {'en': 'I go to bed at', 'ar': 'أنام في'},
+    'timeLatest': {'en': 'Finish the last meal by', 'ar': 'أنهِ آخر وجبة قبل'},
+    'timeNextDay': {'en': 'next day', 'ar': 'اليوم التالي'},
+    'timeSet': {'en': 'Set time', 'ar': 'حدد الوقت'},
+    'timeNote': {'en': 'The main NIDDK GERD page says 2 to 3 hours; the diet page says at least 3 hours. This app uses 3. Your doctor may advise something different.', 'ar': 'تذكر صفحة NIDDK الرئيسية ساعتين إلى ثلاث، وتقول صفحة الغذاء ثلاث ساعات على الأقل. يستخدم التطبيق ثلاثاً. قد ينصحك طبيبك بغير ذلك.'},
+    'bedTitle': {'en': 'Night habits from NIDDK', 'ar': 'عادات الليل من NIDDK'},
+    'bedBody': {'en': 'Elevate your head 6 to 8 inches (about 15 to 20 cm) with a foam wedge or extra pillows under your head and upper back. Quit smoking if you smoke. Talk with your doctor first.', 'ar': 'ارفع رأسك من 6 إلى 8 بوصات (نحو 15 إلى 20 سم) بوسادة إسفنجية مائلة أو وسائد إضافية تحت رأسك وأعلى ظهرك. أقلع عن التدخين إن كنت مدخناً. تحدث مع طبيبك أولاً.'},
+    'src_NIDDK-M': {'en': 'NIDDK, NIH: Acid Reflux (GER & GERD) in Adults (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults)', 'ar': 'NIDDK، المعاهد الوطنية للصحة: الارتجاع الحمضي (GER وGERD) عند البالغين (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults)'},
+    'src_NIDDK-E': {'en': 'NIDDK, NIH: Eating, Diet, & Nutrition for GER & GERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition)', 'ar': 'NIDDK، المعاهد الوطنية للصحة: الأكل والحمية والتغذية في GER وGERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition)'},
+    'src_NIDDK-T': {'en': 'NIDDK, NIH: Treatment for GER & GERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment)', 'ar': 'NIDDK، المعاهد الوطنية للصحة: علاج GER وGERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment)'},
+    'src_APP': {'en': 'This app: example foods and how the tools work', 'ar': 'هذا التطبيق: أمثلة الأطعمة وطريقة عمل الأدوات'},
+    'aboutBody': {'en': 'A food and symptom log for people who get acid reflux: the seven food groups NIDDK links to GERD symptoms with 45 example foods and drinks, a log, a pattern finder that counts your own entries, a meal-timing calculator and a short guide. English and Arabic.', 'ar': 'سجل للطعام والأعراض لمن يعانون من الارتجاع الحمضي: المجموعات السبع التي يربطها NIDDK بأعراض GERD مع 45 طعاماً ومشروباً كأمثلة، وسجل، وكاشف أنماط يعدّ إدخالاتك، وحاسبة توقيت الوجبات، ودليل قصير. بالعربية والإنجليزية.'},
+    'sourcesBody': {'en': 'Food groups, meal timing and lifestyle points come from NIDDK (NIH) pages, in our own words. Example foods are ours. Details are in the guide.', 'ar': 'مجموعات الأطعمة وتوقيت الوجبات ونقاط نمط الحياة من صفحات NIDDK (المعاهد الوطنية للصحة)، بصياغتنا. أمثلة الأطعمة من عندنا. التفاصيل في الدليل.'},
+    'medicalNote': {'en': 'Not medical advice. Check with your doctor before you change your diet or medicines. Seek medical care for symptoms that are severe or do not go away. This app does not diagnose or treat any condition.', 'ar': 'ليس نصيحة طبية. استشر طبيبك قبل تغيير نظامك الغذائي أو أدويتك. اطلب الرعاية الطبية إذا كانت الأعراض شديدة أو لا تزول. لا يشخّص هذا التطبيق أي حالة ولا يعالجها.'},
+    'proFeature1': {'en': 'Full food and symptom log', 'ar': 'سجل كامل للطعام والأعراض'},
+    'proFeature2': {'en': 'Supports new foods and features', 'ar': 'يدعم أطعمة وميزات جديدة'},
+    'guideTitle': {'en': 'Reflux guide', 'ar': 'دليل الارتجاع'},
+    'proTitle': {'en': 'Reflux Tracker Pro', 'ar': 'النسخة الاحترافية'},
+    'logFreeNote': {'en': 'Free: your latest 14 entries. Pro keeps the full log.', 'ar': 'المجاني: آخر 14 إدخالاً. النسخة الاحترافية تحتفظ بالسجل كاملاً.'},
+    'privacy': {'en': 'All data stays on your device. No account, no sign-up. Your food and symptom log is never sent anywhere.', 'ar': 'كل بياناتك تبقى على جهازك. بلا حساب ولا تسجيل. لا يُرسل سجل طعامك وأعراضك إلى أي مكان.'},
+    'openGuide': {'en': 'Reflux guide and sources', 'ar': 'دليل الارتجاع والمصادر'},
+  };
+}

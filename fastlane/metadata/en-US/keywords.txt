@@ -1,0 +1,1 @@
+GERD,heartburn,reflux,food diary,symptoms,triggers,meal timing,acidic,caffeine,spicy,log

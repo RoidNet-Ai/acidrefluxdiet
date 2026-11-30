@@ -1,0 +1,86 @@
+[
+ {
+  "id": "what",
+  "src": "NIDDK-M",
+  "title": {
+   "en": "What reflux and GERD are",
+   "ar": "ما هو الارتجاع المريئي ومرض GERD"
+  },
+  "body": {
+   "en": "Gastroesophageal reflux (GER) happens when stomach contents come back up into the esophagus. Gastroesophageal reflux disease (GERD) is a more severe and long-lasting condition in which reflux causes repeated symptoms or leads to complications over time. Common symptoms are heartburn and regurgitation. GERD may develop when the lower esophageal sphincter becomes weak or relaxes when it should not.",
+   "ar": "الارتجاع المعدي المريئي (GER) يحدث عندما يعود محتوى المعدة إلى المريء. أما مرض الارتجاع المعدي المريئي (GERD) فهو حالة أشد وأطول مدة يسبب فيها الارتجاع أعراضاً متكررة أو مضاعفات مع الوقت. من الأعراض الشائعة حرقة المعدة والقلس. قد ينشأ GERD عندما يضعف العضلة العاصرة السفلية للمريء أو ترتخي في غير وقتها."
+  }
+ },
+ {
+  "id": "foods",
+  "src": "NIDDK-E",
+  "title": {
+   "en": "Foods and drinks commonly linked to symptoms",
+   "ar": "أطعمة ومشروبات ترتبط عادة بالأعراض"
+  },
+  "body": {
+   "en": "Some people with GERD find that certain foods or drinks trigger symptoms or make them worse. Commonly linked: acidic foods such as citrus fruits and tomatoes, alcoholic drinks, chocolate, coffee and other sources of caffeine, high-fat foods, mint and spicy foods. Talk with your doctor about your diet and the foods or drinks that seem to increase your symptoms. Your doctor may suggest reducing or avoiding some of them to see if symptoms improve. The source does not give a list of foods that are safe, and neither does this app.",
+   "ar": "يجد بعض المصابين بـ GERD أن أطعمة أو مشروبات معينة تثير الأعراض أو تزيدها. الأكثر ارتباطاً: الأطعمة الحمضية مثل الحمضيات والطماطم، والمشروبات الكحولية، والشوكولاتة، والقهوة ومصادر الكافيين الأخرى، والأطعمة عالية الدهون، والنعناع، والأطعمة الحارة. تحدث مع طبيبك عن نظامك الغذائي والأطعمة أو المشروبات التي تبدو أنها تزيد أعراضك. قد ينصحك طبيبك بتقليل بعضها أو تجنبها لمعرفة هل تتحسن الأعراض. لا يقدم المصدر قائمة بأطعمة آمنة، ولا يقدمها هذا التطبيق."
+  }
+ },
+ {
+  "id": "timing",
+  "src": "NIDDK-E",
+  "title": {
+   "en": "Meal timing and weight",
+   "ar": "توقيت الوجبات والوزن"
+  },
+  "body": {
+   "en": "If you have symptoms at night or when lying down, eating meals at least 3 hours before you lie down or go to bed may improve symptoms. The main NIDDK GERD page words this as 2 to 3 hours; this app uses 3 hours. If you are overweight or have obesity, your doctor may suggest losing weight to reduce symptoms and can recommend a healthy eating plan.",
+   "ar": "إذا كانت لديك أعراض في الليل أو عند الاستلقاء، فقد يحسّنها تناول الوجبات قبل الاستلقاء أو النوم بثلاث ساعات على الأقل. تذكر صفحة NIDDK الرئيسية عن GERD المدة بين ساعتين وثلاث ساعات، ويستخدم هذا التطبيق ثلاث ساعات. إذا كان وزنك زائداً أو كنت تعاني من السمنة فقد يقترح طبيبك إنقاص الوزن لتخفيف الأعراض ويمكنه التوصية بخطة غذائية صحية."
+  }
+ },
+ {
+  "id": "life",
+  "src": "NIDDK-T",
+  "title": {
+   "en": "Other lifestyle changes",
+   "ar": "تغييرات أخرى في نمط الحياة"
+  },
+  "body": {
+   "en": "Your doctor may recommend elevating your head during sleep by placing a foam wedge or extra pillows under your head and upper back so your body is inclined and your head is raised 6 to 8 inches off the bed (about 15 to 20 cm). Quitting smoking is also on the list if you smoke.",
+   "ar": "قد يوصي طبيبك برفع رأسك أثناء النوم بوضع وسادة إسفنجية مائلة أو وسائد إضافية تحت رأسك وأعلى ظهرك بحيث يميل جسمك ويرتفع رأسك عن السرير من 6 إلى 8 بوصات (نحو 15 إلى 20 سم). كما أن الإقلاع عن التدخين مذكور في القائمة إذا كنت مدخناً."
+  }
+ },
+ {
+  "id": "meds",
+  "src": "NIDDK-T",
+  "title": {
+   "en": "Medicines and procedures: what the source says",
+   "ar": "الأدوية والإجراءات: ما يقوله المصدر"
+  },
+  "body": {
+   "en": "Many GERD medicines can be bought over the counter. Antacids can relieve mild symptoms but should not be used every day or for severe symptoms without talking to your doctor. H2 blockers and proton pump inhibitors (PPIs) lower the amount of acid the stomach makes. If symptoms do not go away with over-the-counter medicines, talk with your doctor. Surgery is considered if symptoms do not improve with lifestyle changes and medicines. This app gives no dosing or medicine advice.",
+   "ar": "يمكن شراء كثير من أدوية GERD دون وصفة. تخفف مضادات الحموضة الأعراض الخفيفة لكن لا ينبغي استخدامها يومياً أو للأعراض الشديدة دون التحدث إلى طبيبك. تقلل حاصرات H2 ومثبطات مضخة البروتون كمية الحمض التي تنتجها المعدة. إذا لم تزل الأعراض بالأدوية بدون وصفة فتحدث مع طبيبك. يُنظر في الجراحة إذا لم تتحسن الأعراض بتغيير نمط الحياة والأدوية. لا يقدم هذا التطبيق جرعات أو نصائح دوائية."
+  }
+ },
+ {
+  "id": "diag",
+  "src": "NIDDK-M",
+  "title": {
+   "en": "Seeing a doctor",
+   "ar": "مراجعة الطبيب"
+  },
+  "body": {
+   "en": "A doctor diagnoses reflux and GERD by reviewing your symptoms and medical history. If symptoms do not improve with lifestyle changes and medicines, you may need medical tests. A food log can be something to show your doctor, but it does not diagnose anything.",
+   "ar": "يشخّص الطبيب الارتجاع ومرض GERD بمراجعة أعراضك وتاريخك الطبي. إذا لم تتحسن الأعراض بتغيير نمط الحياة والأدوية فقد تحتاج إلى فحوصات طبية. يمكن أن يكون سجل الطعام شيئاً تريه لطبيبك، لكنه لا يشخّص شيئاً."
+  }
+ },
+ {
+  "id": "app",
+  "src": "APP",
+  "title": {
+   "en": "How this app works",
+   "ar": "كيف يعمل هذا التطبيق"
+  },
+  "body": {
+   "en": "The food list uses the seven groups NIDDK names. The example foods inside each group are our own and are only examples: triggers differ from person to person. The log and the pattern finder only count what you enter on your own device. A higher symptom rate for a food in your own log is not proof that it causes symptoms.",
+   "ar": "تستخدم قائمة الأطعمة المجموعات السبع التي يذكرها NIDDK. أمثلة الأطعمة داخل كل مجموعة من عندنا وهي أمثلة فقط: تختلف المحفزات من شخص إلى آخر. يعدّ السجل وكاشف الأنماط ما تدخله أنت على جهازك فقط. ارتفاع نسبة الأعراض لطعام ما في سجلك لا يثبت أنه سبب الأعراض."
+  }
+ }
+]

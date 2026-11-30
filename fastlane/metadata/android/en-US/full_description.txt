@@ -1,0 +1,22 @@
+Acid Reflux Diet Tracker helps you notice which foods and drinks go with your reflux symptoms. Log what you eat, rate how you feel, and see counts from your own entries.
+
+FOODS
+- The seven groups NIDDK (NIH) names as commonly linked to GERD symptoms: acidic foods, alcoholic drinks, chocolate, coffee and caffeine, high-fat foods, mint and spicy foods
+- 45 example foods and drinks, with a filter by group. The examples are ours. Triggers differ from person to person, and the list does not say which foods are safe
+
+LOG
+- Pick foods or type your own, then rate symptoms afterwards: none, mild, moderate or severe
+- Delete or clear entries any time. Everything stays on your device
+
+PATTERNS
+- See how often symptoms followed each group and each food in your own log. An item needs 3 entries to show. A high count is not proof of a cause
+
+MEAL TIMING
+- Enter your last meal and see the earliest time to lie down (3 hours, as the NIDDK diet page says), or enter bedtime and see when to finish eating
+
+GUIDE
+- 7 short sections from NIDDK pages: what reflux and GERD are, trigger groups, meal timing and weight, lifestyle changes, medicines in brief, seeing a doctor
+
+Works offline. No account. English and Arabic.
+
+Not medical advice, check with your doctor before you change your diet or medicines. Seek care for severe symptoms or ones that do not go away. This app does not diagnose or treat any condition.

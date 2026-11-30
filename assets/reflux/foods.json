@@ -1,0 +1,368 @@
+[
+{
+"id": "orange",
+"en": "Orange",
+"ar": "برتقال",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "orange_juice",
+"en": "Orange juice",
+"ar": "عصير برتقال",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "lemon",
+"en": "Lemon",
+"ar": "ليمون",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "lime",
+"en": "Lime",
+"ar": "ليمون أخضر",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "grapefruit",
+"en": "Grapefruit",
+"ar": "جريب فروت",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "tomato",
+"en": "Tomato",
+"ar": "طماطم",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "tomato_sauce",
+"en": "Tomato sauce",
+"ar": "صلصة الطماطم",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "ketchup",
+"en": "Ketchup",
+"ar": "كاتشب",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "pineapple",
+"en": "Pineapple",
+"ar": "أناناس",
+"cats": [
+"acidic"
+]
+},
+{
+"id": "beer",
+"en": "Beer",
+"ar": "بيرة",
+"cats": [
+"alcohol"
+]
+},
+{
+"id": "wine",
+"en": "Wine",
+"ar": "نبيذ",
+"cats": [
+"alcohol"
+]
+},
+{
+"id": "spirits",
+"en": "Spirits and cocktails",
+"ar": "مشروبات كحولية وكوكتيلات",
+"cats": [
+"alcohol"
+]
+},
+{
+"id": "dark_choc",
+"en": "Dark chocolate",
+"ar": "شوكولاتة داكنة",
+"cats": [
+"chocolate"
+]
+},
+{
+"id": "milk_choc",
+"en": "Milk chocolate",
+"ar": "شوكولاتة بالحليب",
+"cats": [
+"chocolate",
+"highfat"
+]
+},
+{
+"id": "cocoa",
+"en": "Hot cocoa",
+"ar": "كاكاو ساخن",
+"cats": [
+"chocolate"
+]
+},
+{
+"id": "choc_cake",
+"en": "Chocolate cake",
+"ar": "كعكة الشوكولاتة",
+"cats": [
+"chocolate",
+"highfat"
+]
+},
+{
+"id": "choc_ice",
+"en": "Chocolate ice cream",
+"ar": "آيس كريم الشوكولاتة",
+"cats": [
+"chocolate",
+"highfat"
+]
+},
+{
+"id": "coffee",
+"en": "Coffee",
+"ar": "قهوة",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "espresso",
+"en": "Espresso",
+"ar": "إسبرسو",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "black_tea",
+"en": "Black tea",
+"ar": "شاي أسود",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "green_tea",
+"en": "Green tea",
+"ar": "شاي أخضر",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "cola",
+"en": "Cola",
+"ar": "مشروب كولا",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "energy",
+"en": "Energy drink",
+"ar": "مشروب طاقة",
+"cats": [
+"caffeine"
+]
+},
+{
+"id": "fries",
+"en": "French fries",
+"ar": "بطاطس مقلية",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "fried_chicken",
+"en": "Fried chicken",
+"ar": "دجاج مقلي",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "bacon",
+"en": "Bacon",
+"ar": "لحم مقدد",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "sausage",
+"en": "Sausage",
+"ar": "سجق",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "burger",
+"en": "Cheeseburger",
+"ar": "برجر بالجبن",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "pizza",
+"en": "Pizza",
+"ar": "بيتزا",
+"cats": [
+"highfat",
+"acidic"
+]
+},
+{
+"id": "chips",
+"en": "Potato chips",
+"ar": "رقائق البطاطس",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "cream_sauce",
+"en": "Cream sauce",
+"ar": "صلصة كريمة",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "donut",
+"en": "Doughnut",
+"ar": "دونات",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "butter",
+"en": "Butter",
+"ar": "زبدة",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "full_cheese",
+"en": "Full-fat cheese",
+"ar": "جبن كامل الدسم",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "ice_cream",
+"en": "Ice cream",
+"ar": "آيس كريم",
+"cats": [
+"highfat"
+]
+},
+{
+"id": "pep_tea",
+"en": "Peppermint tea",
+"ar": "شاي النعناع الفلفلي",
+"cats": [
+"mint"
+]
+},
+{
+"id": "mint_gum",
+"en": "Mint gum",
+"ar": "علكة بالنعناع",
+"cats": [
+"mint"
+]
+},
+{
+"id": "mint_candy",
+"en": "Mint candy",
+"ar": "حلوى النعناع",
+"cats": [
+"mint"
+]
+},
+{
+"id": "mint_choc",
+"en": "Mint chocolate",
+"ar": "شوكولاتة بالنعناع",
+"cats": [
+"mint",
+"chocolate"
+]
+},
+{
+"id": "chili",
+"en": "Chili pepper",
+"ar": "فلفل حار",
+"cats": [
+"spicy"
+]
+},
+{
+"id": "hot_sauce",
+"en": "Hot sauce",
+"ar": "صلصة حارة",
+"cats": [
+"spicy"
+]
+},
+{
+"id": "curry",
+"en": "Spicy curry",
+"ar": "كاري حار",
+"cats": [
+"spicy"
+]
+},
+{
+"id": "jalapeno",
+"en": "Jalapeno",
+"ar": "هالابينو",
+"cats": [
+"spicy"
+]
+},
+{
+"id": "salsa",
+"en": "Salsa",
+"ar": "صلصة سالسا",
+"cats": [
+"spicy",
+"acidic"
+]
+},
+{
+"id": "chili_flakes",
+"en": "Chili flakes",
+"ar": "رقائق الفلفل الحار",
+"cats": [
+"spicy"
+]
+}
+]
