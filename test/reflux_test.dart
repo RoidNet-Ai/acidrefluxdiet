@@ -26,7 +26,7 @@ void main() {
   });
 
   test('guide has bilingual sections with known sources and no ad-free or cure claims', () {
-    expect(guide.length, 11);
+    expect(guide.length, 13);
     for (final s in guide) {
       expect(S.has('src_${s.src}', 'en') && S.has('src_${s.src}', 'ar'), isTrue, reason: s.id);
       expect(s.titles['ar']!.isNotEmpty && s.bodies['ar']!.isNotEmpty, isTrue);

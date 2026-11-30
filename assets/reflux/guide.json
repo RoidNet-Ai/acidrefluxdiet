@@ -130,5 +130,29 @@
    "en": "The food list uses the seven groups NIDDK names. The example foods inside each group are our own and are only examples: triggers differ from person to person. The log and the pattern finder only count what you enter on your own device. A higher symptom rate for a food in your own log is not proof that it causes symptoms.",
    "ar": "تستخدم قائمة الأطعمة المجموعات السبع التي يذكرها NIDDK. أمثلة الأطعمة داخل كل مجموعة من عندنا وهي أمثلة فقط: تختلف المحفزات من شخص إلى آخر. يعدّ السجل وكاشف الأنماط ما تدخله أنت على جهازك فقط. ارتفاع نسبة الأعراض لطعام ما في سجلك لا يثبت أنه سبب الأعراض."
   }
+ },
+ {
+  "id": "eating_out",
+  "src": "APP",
+  "title": {
+   "en": "Eating out with reflux",
+   "ar": "الأكل في الخارج مع الارتجاع"
+  },
+  "body": {
+   "en": "Restaurant meals trigger reflux because they are big, fatty and late, not because eating out is forbidden. Stack the odds before you order: eat a small snack an hour before so you are not ravenous, and scan the menu for grilled, baked or steamed instead of fried and creamy. Tomato sauces, garlic-heavy dishes, mint desserts, coffee and carbonated drinks are the common triggers on most menus; tomato-free pasta, grilled fish or chicken with rice or potatoes, and salads with the dressing on the side travel well. Ask for the half portion or box half before you start, because a smaller meal is the single strongest lever. Then stay upright: a short walk after dinner beats the sofa, and a late drive-through on the way home is the classic setup for a bad night.",
+   "ar": "وجبات المطاعم تحفّز الارتجاع لأنها كبيرة ودسمة ومتأخرة، لا لأن الأكل في الخارج ممنوع. رتّب الاحتمالات لصالحك قبل الطلب: كُل وجبة خفيفة صغيرة قبلها بساعة حتى لا تكون جائعاً جداً، وامسح القائمة بحثاً عن المشوي والمخبوز والمطهو بالبخار بدل المقلي والكريمي. صلصات الطماطم والأطباق الكثيرة الثوم وحلويات النعناع والقهوة والمشروبات الغازية هي المحفزات الشائعة في معظم القوائم؛ بينما تسير بسلامة المعكرونة بدون طماطم والسمك أو الدجاج المشوي مع الأرز أو البطاطس والسلطات بصلصة جانبية. اطلب نصف الحصة أو غلّف النصف قبل البدء، فالوجبة الأصغر هي الرافعة الأقوى. ثم ابق منتصباً: مشي قصير بعد العشاء يتفوق على الأريكة، وطلب وجبة سريعة متأخرة في طريق العودة هو التهيئة الكلاسيكية لليلة سيئة."
+  }
+ },
+ {
+  "id": "labels",
+  "src": "APP",
+  "title": {
+   "en": "Reading labels for reflux triggers",
+   "ar": "قراءة الملصقات بحثاً عن محفزات الارتجاع"
+  },
+  "body": {
+   "en": "Packaged foods hide reflux triggers under friendly names, and the ingredients list is where they show. Acids appear as citric acid, ascorbic acid, malic acid and vinegar in sauces, drinks, candies and even flavored chips. Mint hides in teas, gums and chocolates as peppermint or spearmint oil. Tomato shows up as paste or powder in soups, snacks and ready meals. Caffeine is in colas, energy drinks, chocolate-flavored products and some pain relievers. High fat is the quiet one: if fat is one of the first three ingredients, the product sits heavy regardless of other triggers. None of this means a food is banned; it means you can spot your own triggers faster by checking the list instead of guessing from the front of the pack.",
+   "ar": "الأطعمة المعبأة تخفي محفزات الارتجاع تحت أسماء لطيفة، وقائمة المكونات هي مكان ظهورها. تظهر الأحماض كحمض الستريك وحمض الأسكوربيك وحمض الماليك والخل في الصلصات والمشروبات والحلوى وحتى رقائق البطاطس المنكهة. يختبئ النعناع في الشاي والعلك والشوكولاتة كزيت نعناع فلفلي أو رعي. تظهر الطماطم كمعجون أو بودرة في الشوربات والمقرمشات والوجبات الجاهزة. والكافيين في الكولا ومشروبات الطاقة ومنتجات نكهة الشوكولاتة وبعض مسكنات الألم. الدهون العالية هي الهادئة: إن كانت الدهون من أول ثلاثة مكونات فالمنتج ثقيل بغض النظر عن المحفزات الأخرى. لا يعني هذا أن الطعام ممنوع؛ بل يعني أنك تكتشف محفزاتك أسرع بفحص القائمة بدل التخمين من واجهة العبوة."
+  }
  }
 ]

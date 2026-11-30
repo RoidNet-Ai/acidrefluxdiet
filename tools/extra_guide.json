@@ -1,18 +1,66 @@
-{"srcs":{
-"NIDDK-S":["NIDDK, NIH: Symptoms & Causes of GER & GERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes)","NIDDK, NIH: أعراض وأسباب الارتجاع المعدي المريئي (niddk.nih.gov)"],
-"NIDDK-B":["NIDDK, NIH: Definition & Facts for Barrett's Esophagus (niddk.nih.gov/health-information/digestive-diseases/barretts-esophagus/definition-facts)","NIDDK, NIH: تعريف ومعلومات عن مريء باريت (niddk.nih.gov)"],
-"NIDDK-N":["NIDDK, NIH: Symptoms & Causes of GER & GERD in Infants (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-infants/symptoms-causes)","NIDDK, NIH: أعراض وأسباب الارتجاع عند الرضّع (niddk.nih.gov)"]},
-"sections":[
-{"id":"symptoms","src":"NIDDK-S","te":"Symptoms and when to see a doctor","ta":"الأعراض ومتى تراجعين الطبيب",
-"be":"NIDDK says GER and GERD commonly cause heartburn (a burning feeling in the middle of the chest, behind the breastbone) and regurgitation (stomach contents coming back up, perhaps with a taste of food or acid). Not everyone with GERD has these. Other symptoms include chest pain, nausea, problems or pain when swallowing, and chronic cough or hoarseness.\n\nNIDDK says to see a doctor if you think you have GERD or symptoms do not improve with over-the-counter medicines or lifestyle changes. See a doctor also for chest pain, loss of appetite, persistent vomiting, problems or pain swallowing, signs of bleeding (vomit with blood or like coffee grounds, black tarry or bloody stool) or unexplained weight loss.\n\nChest pain can have other causes. This app cannot tell them apart. If you are worried, get urgent medical help in your country.",
-"ba":"تقول NIDDK إن الارتجاع المعدي المريئي (GER وGERD) يسبب عادة حرقة المعدة (إحساس حارق في وسط الصدر خلف عظمة القص) والقلس (عودة محتويات المعدة إلى الأعلى وربما مع طعم الطعام أو الحمض). وليس كل مصاب بـGERD يعاني منهما. ومن الأعراض الأخرى ألم الصدر والغثيان ومشاكل أو ألم عند البلع والسعال المزمن أو بحة الصوت.\n\nوتقول NIDDK راجعي الطبيب إن ظننتِ أن لديك GERD أو لم تتحسن الأعراض بالأدوية بدون وصفة أو بتغييرات نمط الحياة. وراجعيه أيضاً عند ألم الصدر أو فقدان الشهية أو القيء المستمر أو مشاكل أو ألم البلع أو علامات النزف (قيء فيه دم أو يشبه القهوة المطحونة أو براز أسود قطراني أو دموي) أو فقدان وزن غير مبرر.\n\nقد يكون لألم الصدر أسباب أخرى. وهذا التطبيق لا يستطيع التمييز بينها. إن كنتِ قلقة فاطلبي مساعدة طبية عاجلة في بلدك."},
-{"id":"causes","src":"NIDDK-S","te":"What may cause GERD","ta":"ما الذي قد يسبب GERD",
-"be":"NIDDK says the lower esophageal sphincter and diaphragm usually stop stomach contents coming back up, and many people have reflux once in a while. GERD may develop if the sphincter becomes weak or relaxes when it should not.\n\nFactors NIDDK names that may affect the sphincter: being overweight or having obesity, being pregnant, and smoking or inhaling secondhand smoke. NIDDK also says some medicines can cause GERD or make symptoms worse. Ask your doctor or pharmacist about your own medicines. Do not stop a medicine on your own.",
-"ba":"تقول NIDDK إن العضلة العاصرة السفلية للمريء والحجاب الحاجز يمنعان عادة عودة محتويات المعدة، وإن كثيرين يعانون الارتجاع بين الحين والآخر. وقد يتطور GERD إذا ضعفت العاصرة أو ارتخت في وقت غير مناسب.\n\nوالعوامل التي تذكرها NIDDK وقد تؤثر في العاصرة: زيادة الوزن أو السمنة والحمل والتدخين أو استنشاق دخان التدخين السلبي. وتقول أيضاً إن بعض الأدوية قد تسبب GERD أو تزيد أعراضه. اسألي طبيبك أو الصيدلي عن أدويتك. ولا توقفي دواءً من تلقاء نفسك."},
-{"id":"barrett","src":"NIDDK-B","te":"Barrett's esophagus: a possible complication","ta":"مريء باريت: مضاعفة محتملة",
-"be":"NIDDK says Barrett's esophagus is a change in the lining of the esophagus so it becomes more like the lining of the intestine, and it can raise the risk of esophageal cancer. You are more likely to develop it if you have GERD, are male, White, age 50 or older, use tobacco, have excess weight around the waist, or have a family history of Barrett's or esophageal cancer.\n\nNIDDK says most people with Barrett's do not develop cancer. Abnormal cells (dysplasia) may appear first, low grade or high grade, and high grade carries more risk. You may have Barrett's for many years before cancer develops.\n\nThis is why long-lasting reflux is worth discussing with a doctor. The app does not diagnose it.",
-"ba":"تقول NIDDK إن مريء باريت تغيّر في بطانة المريء تصبح فيه أشبه ببطانة الأمعاء، وقد يرفع خطر سرطان المريء. ويزداد احتمال حدوثه إن كان لديك GERD أو كنت ذكراً أو أبيض البشرة أو بعمر 50 فأكثر أو تستخدم التبغ أو لديك وزن زائد حول الخصر أو تاريخ عائلي لمريء باريت أو سرطان المريء.\n\nوتقول إن معظم المصابين بمريء باريت لا يصابون بالسرطان. وقد تظهر أولاً خلايا غير طبيعية (خلل التنسج) منخفضة أو عالية الدرجة، والعالية أكثر خطراً. وقد تعيشين مع مريء باريت سنوات طويلة قبل ظهور السرطان.\n\nولهذا يستحق الارتجاع الطويل الأمد النقاش مع الطبيب. والتطبيق لا يشخّص ذلك."},
-{"id":"infants","src":"NIDDK-N","te":"Reflux in infants: not covered by this app","ta":"الارتجاع عند الرضّع: لا يغطيه هذا التطبيق",
-"be":"This app's food list and tools are for adults. NIDDK says spitting up is common in infants, and that infants with GERD may also arch the back, choke or gag, be irritable, refuse to eat, gain weight poorly, cough or wheeze. Many other conditions cause similar signs, so doctors may test for them first.\n\nNIDDK says to call a doctor right away if an infant has signs such as unusual crying or extreme irritability, poor weight gain, trouble breathing or swallowing, blood in vomit or stool, signs of dehydration such as no wet diapers for 3 hours or more, large or forceful (projectile) vomiting, green or yellow vomit, or reflux that starts before 2 weeks or after 6 months of age.\n\nDo not use the adult food list for babies. Ask your child's doctor.",
-"ba":"قائمة الطعام وأدوات هذا التطبيق للبالغين. تقول NIDDK إن القلس شائع عند الرضّع، وإن الرضّع المصابين بـGERD قد يقوّسون ظهورهم أو يختنقون أو يتقيؤون أو يكونون سريعي الانفعال أو يرفضون الأكل أو يكتسبون الوزن ببطء أو يسعلون أو يصدر عنهم صفير. وكثير من الحالات الأخرى تسبب علامات مشابهة لذا قد يفحصها الأطباء أولاً.\n\nوتقول NIDDK اتصلي بالطبيب فوراً إن ظهر على الرضيع بكاء غير معتاد أو انفعال شديد أو ضعف في زيادة الوزن أو صعوبة في التنفس أو البلع أو دم في القيء أو البراز أو علامات الجفاف مثل عدم وجود حفاضات مبللة لمدة 3 ساعات أو أكثر أو قيء كثير أو قوي (قذفي) أو قيء أخضر أو أصفر أو ارتجاع يبدأ قبل عمر أسبوعين أو بعد 6 أشهر.\n\nلا تستخدمي قائمة طعام البالغين للرضّع. اسألي طبيب طفلك."}
-]}
+{
+ "srcs": {
+  "NIDDK-S": [
+   "NIDDK, NIH: Symptoms & Causes of GER & GERD (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes)",
+   "NIDDK, NIH: أعراض وأسباب الارتجاع المعدي المريئي (niddk.nih.gov)"
+  ],
+  "NIDDK-B": [
+   "NIDDK, NIH: Definition & Facts for Barrett's Esophagus (niddk.nih.gov/health-information/digestive-diseases/barretts-esophagus/definition-facts)",
+   "NIDDK, NIH: تعريف ومعلومات عن مريء باريت (niddk.nih.gov)"
+  ],
+  "NIDDK-N": [
+   "NIDDK, NIH: Symptoms & Causes of GER & GERD in Infants (niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-infants/symptoms-causes)",
+   "NIDDK, NIH: أعراض وأسباب الارتجاع عند الرضّع (niddk.nih.gov)"
+  ]
+ },
+ "sections": [
+  {
+   "id": "symptoms",
+   "src": "NIDDK-S",
+   "te": "Symptoms and when to see a doctor",
+   "ta": "الأعراض ومتى تراجعين الطبيب",
+   "be": "NIDDK says GER and GERD commonly cause heartburn (a burning feeling in the middle of the chest, behind the breastbone) and regurgitation (stomach contents coming back up, perhaps with a taste of food or acid). Not everyone with GERD has these. Other symptoms include chest pain, nausea, problems or pain when swallowing, and chronic cough or hoarseness.\n\nNIDDK says to see a doctor if you think you have GERD or symptoms do not improve with over-the-counter medicines or lifestyle changes. See a doctor also for chest pain, loss of appetite, persistent vomiting, problems or pain swallowing, signs of bleeding (vomit with blood or like coffee grounds, black tarry or bloody stool) or unexplained weight loss.\n\nChest pain can have other causes. This app cannot tell them apart. If you are worried, get urgent medical help in your country.",
+   "ba": "تقول NIDDK إن الارتجاع المعدي المريئي (GER وGERD) يسبب عادة حرقة المعدة (إحساس حارق في وسط الصدر خلف عظمة القص) والقلس (عودة محتويات المعدة إلى الأعلى وربما مع طعم الطعام أو الحمض). وليس كل مصاب بـGERD يعاني منهما. ومن الأعراض الأخرى ألم الصدر والغثيان ومشاكل أو ألم عند البلع والسعال المزمن أو بحة الصوت.\n\nوتقول NIDDK راجعي الطبيب إن ظننتِ أن لديك GERD أو لم تتحسن الأعراض بالأدوية بدون وصفة أو بتغييرات نمط الحياة. وراجعيه أيضاً عند ألم الصدر أو فقدان الشهية أو القيء المستمر أو مشاكل أو ألم البلع أو علامات النزف (قيء فيه دم أو يشبه القهوة المطحونة أو براز أسود قطراني أو دموي) أو فقدان وزن غير مبرر.\n\nقد يكون لألم الصدر أسباب أخرى. وهذا التطبيق لا يستطيع التمييز بينها. إن كنتِ قلقة فاطلبي مساعدة طبية عاجلة في بلدك."
+  },
+  {
+   "id": "causes",
+   "src": "NIDDK-S",
+   "te": "What may cause GERD",
+   "ta": "ما الذي قد يسبب GERD",
+   "be": "NIDDK says the lower esophageal sphincter and diaphragm usually stop stomach contents coming back up, and many people have reflux once in a while. GERD may develop if the sphincter becomes weak or relaxes when it should not.\n\nFactors NIDDK names that may affect the sphincter: being overweight or having obesity, being pregnant, and smoking or inhaling secondhand smoke. NIDDK also says some medicines can cause GERD or make symptoms worse. Ask your doctor or pharmacist about your own medicines. Do not stop a medicine on your own.",
+   "ba": "تقول NIDDK إن العضلة العاصرة السفلية للمريء والحجاب الحاجز يمنعان عادة عودة محتويات المعدة، وإن كثيرين يعانون الارتجاع بين الحين والآخر. وقد يتطور GERD إذا ضعفت العاصرة أو ارتخت في وقت غير مناسب.\n\nوالعوامل التي تذكرها NIDDK وقد تؤثر في العاصرة: زيادة الوزن أو السمنة والحمل والتدخين أو استنشاق دخان التدخين السلبي. وتقول أيضاً إن بعض الأدوية قد تسبب GERD أو تزيد أعراضه. اسألي طبيبك أو الصيدلي عن أدويتك. ولا توقفي دواءً من تلقاء نفسك."
+  },
+  {
+   "id": "barrett",
+   "src": "NIDDK-B",
+   "te": "Barrett's esophagus: a possible complication",
+   "ta": "مريء باريت: مضاعفة محتملة",
+   "be": "NIDDK says Barrett's esophagus is a change in the lining of the esophagus so it becomes more like the lining of the intestine, and it can raise the risk of esophageal cancer. You are more likely to develop it if you have GERD, are male, White, age 50 or older, use tobacco, have excess weight around the waist, or have a family history of Barrett's or esophageal cancer.\n\nNIDDK says most people with Barrett's do not develop cancer. Abnormal cells (dysplasia) may appear first, low grade or high grade, and high grade carries more risk. You may have Barrett's for many years before cancer develops.\n\nThis is why long-lasting reflux is worth discussing with a doctor. The app does not diagnose it.",
+   "ba": "تقول NIDDK إن مريء باريت تغيّر في بطانة المريء تصبح فيه أشبه ببطانة الأمعاء، وقد يرفع خطر سرطان المريء. ويزداد احتمال حدوثه إن كان لديك GERD أو كنت ذكراً أو أبيض البشرة أو بعمر 50 فأكثر أو تستخدم التبغ أو لديك وزن زائد حول الخصر أو تاريخ عائلي لمريء باريت أو سرطان المريء.\n\nوتقول إن معظم المصابين بمريء باريت لا يصابون بالسرطان. وقد تظهر أولاً خلايا غير طبيعية (خلل التنسج) منخفضة أو عالية الدرجة، والعالية أكثر خطراً. وقد تعيشين مع مريء باريت سنوات طويلة قبل ظهور السرطان.\n\nولهذا يستحق الارتجاع الطويل الأمد النقاش مع الطبيب. والتطبيق لا يشخّص ذلك."
+  },
+  {
+   "id": "infants",
+   "src": "NIDDK-N",
+   "te": "Reflux in infants: not covered by this app",
+   "ta": "الارتجاع عند الرضّع: لا يغطيه هذا التطبيق",
+   "be": "This app's food list and tools are for adults. NIDDK says spitting up is common in infants, and that infants with GERD may also arch the back, choke or gag, be irritable, refuse to eat, gain weight poorly, cough or wheeze. Many other conditions cause similar signs, so doctors may test for them first.\n\nNIDDK says to call a doctor right away if an infant has signs such as unusual crying or extreme irritability, poor weight gain, trouble breathing or swallowing, blood in vomit or stool, signs of dehydration such as no wet diapers for 3 hours or more, large or forceful (projectile) vomiting, green or yellow vomit, or reflux that starts before 2 weeks or after 6 months of age.\n\nDo not use the adult food list for babies. Ask your child's doctor.",
+   "ba": "قائمة الطعام وأدوات هذا التطبيق للبالغين. تقول NIDDK إن القلس شائع عند الرضّع، وإن الرضّع المصابين بـGERD قد يقوّسون ظهورهم أو يختنقون أو يتقيؤون أو يكونون سريعي الانفعال أو يرفضون الأكل أو يكتسبون الوزن ببطء أو يسعلون أو يصدر عنهم صفير. وكثير من الحالات الأخرى تسبب علامات مشابهة لذا قد يفحصها الأطباء أولاً.\n\nوتقول NIDDK اتصلي بالطبيب فوراً إن ظهر على الرضيع بكاء غير معتاد أو انفعال شديد أو ضعف في زيادة الوزن أو صعوبة في التنفس أو البلع أو دم في القيء أو البراز أو علامات الجفاف مثل عدم وجود حفاضات مبللة لمدة 3 ساعات أو أكثر أو قيء كثير أو قوي (قذفي) أو قيء أخضر أو أصفر أو ارتجاع يبدأ قبل عمر أسبوعين أو بعد 6 أشهر.\n\nلا تستخدمي قائمة طعام البالغين للرضّع. اسألي طبيب طفلك."
+  },
+  {
+   "id": "eating_out",
+   "src": "APP",
+   "te": "Eating out with reflux",
+   "ta": "الأكل في الخارج مع الارتجاع",
+   "be": "Restaurant meals trigger reflux because they are big, fatty and late, not because eating out is forbidden. Stack the odds before you order: eat a small snack an hour before so you are not ravenous, and scan the menu for grilled, baked or steamed instead of fried and creamy. Tomato sauces, garlic-heavy dishes, mint desserts, coffee and carbonated drinks are the common triggers on most menus; tomato-free pasta, grilled fish or chicken with rice or potatoes, and salads with the dressing on the side travel well. Ask for the half portion or box half before you start, because a smaller meal is the single strongest lever. Then stay upright: a short walk after dinner beats the sofa, and a late drive-through on the way home is the classic setup for a bad night.",
+   "ba": "وجبات المطاعم تحفّز الارتجاع لأنها كبيرة ودسمة ومتأخرة، لا لأن الأكل في الخارج ممنوع. رتّب الاحتمالات لصالحك قبل الطلب: كُل وجبة خفيفة صغيرة قبلها بساعة حتى لا تكون جائعاً جداً، وامسح القائمة بحثاً عن المشوي والمخبوز والمطهو بالبخار بدل المقلي والكريمي. صلصات الطماطم والأطباق الكثيرة الثوم وحلويات النعناع والقهوة والمشروبات الغازية هي المحفزات الشائعة في معظم القوائم؛ بينما تسير بسلامة المعكرونة بدون طماطم والسمك أو الدجاج المشوي مع الأرز أو البطاطس والسلطات بصلصة جانبية. اطلب نصف الحصة أو غلّف النصف قبل البدء، فالوجبة الأصغر هي الرافعة الأقوى. ثم ابق منتصباً: مشي قصير بعد العشاء يتفوق على الأريكة، وطلب وجبة سريعة متأخرة في طريق العودة هو التهيئة الكلاسيكية لليلة سيئة."
+  },
+  {
+   "id": "labels",
+   "src": "APP",
+   "te": "Reading labels for reflux triggers",
+   "ta": "قراءة الملصقات بحثاً عن محفزات الارتجاع",
+   "be": "Packaged foods hide reflux triggers under friendly names, and the ingredients list is where they show. Acids appear as citric acid, ascorbic acid, malic acid and vinegar in sauces, drinks, candies and even flavored chips. Mint hides in teas, gums and chocolates as peppermint or spearmint oil. Tomato shows up as paste or powder in soups, snacks and ready meals. Caffeine is in colas, energy drinks, chocolate-flavored products and some pain relievers. High fat is the quiet one: if fat is one of the first three ingredients, the product sits heavy regardless of other triggers. None of this means a food is banned; it means you can spot your own triggers faster by checking the list instead of guessing from the front of the pack.",
+   "ba": "الأطعمة المعبأة تخفي محفزات الارتجاع تحت أسماء لطيفة، وقائمة المكونات هي مكان ظهورها. تظهر الأحماض كحمض الستريك وحمض الأسكوربيك وحمض الماليك والخل في الصلصات والمشروبات والحلوى وحتى رقائق البطاطس المنكهة. يختبئ النعناع في الشاي والعلك والشوكولاتة كزيت نعناع فلفلي أو رعي. تظهر الطماطم كمعجون أو بودرة في الشوربات والمقرمشات والوجبات الجاهزة. والكافيين في الكولا ومشروبات الطاقة ومنتجات نكهة الشوكولاتة وبعض مسكنات الألم. الدهون العالية هي الهادئة: إن كانت الدهون من أول ثلاثة مكونات فالمنتج ثقيل بغض النظر عن المحفزات الأخرى. لا يعني هذا أن الطعام ممنوع؛ بل يعني أنك تكتشف محفزاتك أسرع بفحص القائمة بدل التخمين من واجهة العبوة."
+  }
+ ]
+}
