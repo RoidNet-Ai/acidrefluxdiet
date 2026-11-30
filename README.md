@@ -2,14 +2,14 @@
 
 Flutter app (English and Arabic): a food and symptom log for people with acid reflux.
 
-**Status: thin lean-template v1. Nothing published.**
+**Status: leaner-than-ideal v1.1 (guide thickened from 7 to 11 sections, same food list and tools). Nothing published.**
 
 ## What is in it
 - The 7 food and drink groups NIDDK names as commonly linked to GERD symptoms, with 45 example foods and drinks (the examples are ours; filter by group)
 - Food and symptom log (none/mild/moderate/severe; free limit 14 entries, rest behind Pro)
 - Pattern finder: symptom counts per group and per food from the user's own log (3 entries minimum per item; not a diagnosis)
 - Meal-timing calculator: last meal to earliest lie-down, or bedtime to latest last meal, at 3 hours
-- Guide: 7 sections from NIDDK pages
+- Guide: 11 sections from NIDDK pages (4 added in this pass: symptoms and when to see a doctor, causes, Barrett's esophagus, infants; kept in tools/extra_guide.json, re-run the merge after regenerating)
 - Store assets, fastlane metadata (EN/AR), AdMob and RevenueCat placeholders (pro_weekly, monthly, yearly, lifetime)
 
 ## Not included
