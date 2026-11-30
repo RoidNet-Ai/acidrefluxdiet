@@ -12,9 +12,9 @@ void main() {
   final foods = Data.parseFoods(File('assets/reflux/foods.json').readAsStringSync());
   final guide = Data.parseSections(File('assets/reflux/guide.json').readAsStringSync());
 
-  test('45 foods, every NIDDK group covered, names in both languages', () {
-    expect(foods.length, 45);
-    expect({for (final f in foods) f.id}.length, 45);
+  test('76 foods, every NIDDK group covered, names in both languages', () {
+    expect(foods.length, 76);
+    expect({for (final f in foods) f.id}.length, 76);
     for (final c in kCats) {
       expect(foods.where((f) => f.cats.contains(c)).length, greaterThanOrEqualTo(3), reason: c);
       expect(S.has('cat_$c', 'ar'), isTrue);
