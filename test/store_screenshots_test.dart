@@ -1,6 +1,10 @@
-// Store screenshots. Run locally with:
-//   STORE_SHOTS=1 flutter test test/store_screenshots_test.dart
-// Output: build/store_shots/<lang>/<n>.png at 1290x2796. Not part of CI.
+// Store screenshot frames, six screens in English and Arabic. Each frame is
+// written twice: the 1290x2796 PNG that goes to the store, into
+// build/store_shots/<lang>/<n>.png, and a golden in test/goldens/<lang>/<n>.png
+// that flutter test compares on every run, so a frame that rots fails.
+// The golden is captured at logical size, so it guards the layout rather than
+// the store resolution. To re-record deliberately: flutter test
+// --update-goldens, then open every frame before committing it.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -27,7 +31,6 @@ Future<void> _font(String family, List<String> paths) async {
 void main() {
   testWidgets(
     'store screenshots',
-    skip: Platform.environment['STORE_SHOTS'] == null,
     (tester) async {
       // Fonts are bundled in test/fonts so this runs on any machine. DejaVu
       // stands in for Roboto, which the test engine does not ship; its metrics
@@ -45,7 +48,9 @@ void main() {
       tester.view.devicePixelRatio = 3;
       addTearDown(tester.view.reset);
 
-      final now = DateTime.now().millisecondsSinceEpoch;
+      // Fixed, not DateTime.now(): the log dates are baked into the frames, so a
+      // moving clock would fail the goldens every midnight.
+      final now = DateTime(2026, 12, 20, 12).millisecondsSinceEpoch;
       final rows = jsonDecode('[[0, ["coffee", "fries"], "", 2], [0, ["pep_tea"], "", 0], [1, ["orange_juice", "coffee"], "", 1], [1, ["tomato_sauce"], "", 2], [2, ["dark_choc"], "", 2], [2, ["coffee"], "", 1], [3, ["fries", "burger"], "", 3], [3, ["pep_tea"], "", 0], [4, ["coffee"], "", 1], [4, ["tomato_sauce", "pizza"], "", 2], [5, ["dark_choc"], "", 1], [5, ["fries"], "", 2], [6, ["pep_tea"], "", 0], [6, ["orange"], "", 0], [7, ["coffee"], "", 0], [8, ["dark_choc"], "", 0], [8, ["fries"], "", 1], [9, ["tomato_sauce"], "", 0], [9, ["orange"], "", 1], [10, ["orange_juice"], "", 0]]') as List;
       final log = [
         for (final r in rows)
@@ -84,6 +89,10 @@ void main() {
             ..createSync(recursive: true);
           file.writeAsBytesSync(bytes!.buffer.asUint8List());
         });
+        await expectLater(
+          find.byKey(key),
+          matchesGoldenFile('goldens/$lang/$n.png'),
+        );
       }
 
       Future<void> tour() async {
