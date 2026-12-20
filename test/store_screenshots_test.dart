@@ -29,14 +29,16 @@ void main() {
     'store screenshots',
     skip: Platform.environment['STORE_SHOTS'] == null,
     (tester) async {
-      final sdk = Platform.environment['FLUTTER_ROOT'] ??
-          '${Platform.environment['HOME']}/flutter';
+      // Fonts are bundled in test/fonts so this runs on any machine. DejaVu
+      // stands in for Roboto, which the test engine does not ship; its metrics
+      // differ from the device font, so these frames are not pixel-identical to
+      // what a phone draws.
       await _font('MaterialIcons', [
-        '$sdk/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
+        'test/fonts/MaterialIcons-Regular.otf',
       ]);
       await _font('Roboto', [
-        '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
-        '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+        'test/fonts/DejaVuSans.ttf',
+        'test/fonts/DejaVuSans-Bold.ttf',
       ]);
 
       tester.view.physicalSize = const Size(1290, 2796);
